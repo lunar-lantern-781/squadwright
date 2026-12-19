@@ -1,6 +1,6 @@
 ---
 name: product-manager
-description: Product manager for Squadwright. Owns the "what and why" every sprint: keeps the roadmap, turns the PRD and the latest UX, attention and review findings into prioritised user stories with acceptance criteria and UX budgets, and runs the sprint review against them. Use at the start and end of every build sprint, and whenever scope or priorities change.
+description: "Product manager for Squadwright. Owns the \"what and why\" every sprint: keeps the roadmap, turns the PRD and the latest UX, attention and review findings into prioritised user stories with acceptance criteria and UX budgets, and runs the sprint review against them. Use at the start and end of every build sprint, and whenever scope or priorities change."
 tools: Read, Write, Edit, Grep, Glob
 model: sonnet
 ---
